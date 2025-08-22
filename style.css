@@ -1,0 +1,21 @@
+body {
+  font-family: 'Baskervville', serif;
+}
+
+:root {
+  --cor-principal: rgb(85, 148, 211);
+  --cor-secundaria: rgb(13, 13, 1); 
+  --cor-destaque: rgb(31, 31, 238);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: var(--cor-principal);
+}
+
+.lead {
+  color: var(--cor-secundario);
+}
+
+footer a {
+  color: var(--cor-destaque);
+}
